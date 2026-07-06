@@ -1,0 +1,143 @@
+.root{
+    -fx-background-color:#E8F5E9;
+    -fx-font-family:"Segoe UI";
+}
+
+.title{
+    -fx-font-size:34px;
+    -fx-font-weight:bold;
+    -fx-text-fill:#1B5E20;
+}
+
+.heading{
+    -fx-font-size:22px;
+    -fx-font-weight:bold;
+    -fx-text-fill:#2E7D32;
+}
+
+.card{
+    -fx-background-color:white;
+    -fx-background-radius:20;
+    -fx-border-radius:20;
+    -fx-padding:25;
+
+    -fx-effect:dropshadow(
+            gaussian,
+            rgba(0,0,0,.25),
+            18,
+            0,
+            0,
+            5
+    );
+}
+
+.button{
+
+    -fx-font-size:16px;
+    -fx-font-weight:bold;
+
+    -fx-background-radius:35;
+
+    -fx-border-radius:35;
+
+    -fx-padding:12 25;
+
+    -fx-cursor:hand;
+
+}
+
+.vote-btn{
+    -fx-background-color:#43A047;
+    -fx-text-fill:white;
+}
+
+.vote-btn:hover{
+
+    -fx-background-color:#2E7D32;
+
+    -fx-scale-x:1.05;
+    -fx-scale-y:1.05;
+
+}
+
+.view-btn{
+
+    -fx-background-color:#1E88E5;
+
+    -fx-text-fill:white;
+
+}
+
+.view-btn:hover{
+
+    -fx-background-color:#1565C0;
+
+    -fx-scale-x:1.05;
+    -fx-scale-y:1.05;
+
+}
+
+.profile-btn{
+
+    -fx-background-color:#8E24AA;
+
+    -fx-text-fill:white;
+
+}
+
+.profile-btn:hover{
+
+    -fx-background-color:#6A1B9A;
+
+    -fx-scale-x:1.05;
+    -fx-scale-y:1.05;
+
+}
+
+.logout-btn{
+
+    -fx-background-color:#E53935;
+
+    -fx-text-fill:white;
+
+}
+
+.logout-btn:hover{
+
+    -fx-background-color:#C62828;
+
+    -fx-scale-x:1.05;
+    -fx-scale-y:1.05;
+
+}
+
+.back-btn{
+
+    -fx-background-color:#607D8B;
+
+    -fx-text-fill:white;
+
+}
+
+.back-btn:hover{
+
+    -fx-background-color:#455A64;
+
+    -fx-scale-x:1.05;
+    -fx-scale-y:1.05;
+
+}
+
+.scroll-pane{
+
+    -fx-background:#E8F5E9;
+
+    -fx-background-color:#E8F5E9;
+
+}
+
+.scroll-pane > .viewport{
+
+    -fx-background-color:#E8F5E9;
+
+}
